@@ -1,5 +1,5 @@
 ### Privacy policy for 'KrakTram' app
-This app uses your location to select all tram/bus-stops within specified range. This location is not trasmitted anywhere.
+This app uses your location to select all tram/bus-stops within specified range. This location is not transmitted anywhere.
 
 See also app guide.
 
