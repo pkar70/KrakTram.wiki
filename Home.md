@@ -8,13 +8,13 @@
 | [[img/KrakTram.guide-MainPagePin.jpg]] | 	Po wyborze przystanku, ikonka lupki (szukania) zmienia się na pinezkę <br/> 1. Zapamiętanie przystanku jako ulubionego. |
 | [[img/KrakTram.guide-mainPageUnpin.jpg]] | 	Po wyborze ulubionego, pojawia się ikonka kosza <br/> 1. usuń pozycję z listy ulubionych |
 | ##Departures / odjazdy |
-| [[img/KrakTram.guide-Odjazdy.jpg]] | Aplikacja prezentuje odjazdy z wszystkich przystanków znajdujących się w zadanej (w [Ustawieniach](.#settings), poz. 4) odległości od wskazanego miejsca. <br/><br/> 1. numer linii <br/> 2. kierunek <br/> 3. za ile jest odjazd (w minutach, gdy znany jest czas rzeczywisty, albo jako gg:mm gdy jest to czas rozkładowy) <br/> 4. przystanek (wraz z odległością, i czasem dojścia) <br/> <br/>
-Każde z pól 1..4 ma przypisane menu kontekstowe (tylko Windows) |
-| [[img/KrakTram.guide-Odjazdy-AppBar.jpg]] | . |
-| [[img/KrakTram.guide-Odjazdy-MenuLinia.jpg]] | . |
-| [[img/KrakTram.guide-Odjazdy-MenuKierunek.jpg]] | . |
-| [[img/KrakTram.guide-Odjazdy-MenuPrzystanek.jpg]] | . |
-| [[img/KrakTram.guide-Odjazdy-MenuCzas.jpg]] | . |
+| [[img/KrakTram.guide-Odjazdy.jpg]] | Aplikacja prezentuje odjazdy z wszystkich przystanków znajdujących się w zadanej (w [Ustawieniach](.#settings), poz. 4) odległości od wskazanego miejsca. <br/><br/> 1. numer linii <br/> 2. kierunek <br/> 3. za ile jest odjazd (w minutach, gdy znany jest czas rzeczywisty, albo jako gg:mm gdy jest to czas rozkładowy) <br/> 4. przystanek (wraz z odległością, i czasem dojścia) <br/> Każde z pól 1..4 ma przypisane menu kontekstowe (tylko Windows) |
+| [[img/KrakTram.guide-Odjazdy-AppBar.jpg]] | **Menu strony Odjazdy** <br/> 1. sortowanie według nr linii, przystanku, kierunku lub czasu <br/>  2. ponowne wczytanie danych <br/> 3. przejście do strony ustawień ([skok](.#settings)) |
+| [[img/KrakTram.guide-Odjazdy-MenuLinia.jpg]] | **Menu kontekstowe numeru linii** <br/> 1. sortuj według numeru linii <br/> 2. przejście do strony z listą przystanków linii ([skok](.#trasa) <br/> Podwójne kliknięcie na numerze linii jest tożsame z wybraniem z menu przejścia do strony listy przystanków (dla Android, to jedyna możliwość tego przejścia). |
+| [[img/KrakTram.guide-Odjazdy-MenuKierunek.jpg]] | **Menu kontekstowe kierunku** <br/> 1. sortuj według kierunku <br/> 2. ukryj dany kierunek <br/> 3. ukryj wszystkie inne kierunki  <br/> Na Android, sortowanie można wybrać z menu strony; pozostała funkcjonalność jest niedostępna. |
+| [[img/KrakTram.guide-Odjazdy-MenuPrzystanek.jpg]] | **Menu kontekstowe przystanku** <br/> 1. sortuj według nazwy przystanku <br/> Na Android, sortowanie można wybrać z menu strony. |
+| [[img/KrakTram.guide-Odjazdy-MenuCzas.jpg]] | **Menu kontekstowe czasu odjazdu** <br/> 1. sortuj według czasu odjazdu <br/> 2. czas rozkładowy <br/> 3. czas rzeczywisty (lub "!ERR", jeśli jest nieznany) <br/> Na Android, sortowanie można wybrać z menu strony; pozostała funkcjonalność jest niedostępna. |
+| ##route / trasa |
 | [[img/KrakTram.guide-trasa.jpg]] | . |
 | [[img/KrakTram.guide-reroutesList.jpg]] | . |
 | [[img/KrakTram.guide-reroutesEntry.jpg]] | . |
