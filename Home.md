@@ -1,3 +1,3 @@
 [[img/KrakTram-splash.jpg]]
 
-|Welcome to the KrakTram wiki!|# KrakTram|
+| Welcome to the KrakTram wiki! | # KrakTram |
