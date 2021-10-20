@@ -3,8 +3,7 @@
 | [[img/KrakTram-splash.jpg]] | **KrakTram** |
 | ---- | ---- |
 | **MainPage / strona główna** |
-| [[img/KrakTram.Guide-mainPage1.jpg]] | 1. numer wersji (widoczne 1912 oznacza grudzień 2019 roku)
-2. pokaż odjazdy z pobliskich przystanków
+| [[img/KrakTram.Guide-mainPage1.jpg]] | 1. numer wersji (widoczne 1912 oznacza grudzień 2019 roku)  <br/> 2. pokaż odjazdy z pobliskich przystanków
 3. wybierz miejsce z mapy (tylko Windows) ([skok](.#mapka))
 4. lista zapamiętanych miejsc
 5. lista przystanków tramwajowych
