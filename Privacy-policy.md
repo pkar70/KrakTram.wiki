@@ -6,4 +6,4 @@ See also app guide.
 ### Polityka prywatności aplikacji 'Medium calendar tile'
 Aplikacja, ze swojej natury, korzysta z danych o Twojej lokalizacji - inaczej nie byłaby w stanie znaleźć najbliższych przystanków. Informacji tej nigdzie nie odsyła.
 
-Zobacz instrukcję.
+Zobacz [instrukcję](instrukcja).
