@@ -10,8 +10,9 @@
 
 ### odjazdy
 
-| [[img/KrakTram.guide-Odjazdy.jpg]] | Aplikacja prezentuje odjazdy z wszystkich przystanków znajdujących się w zadanej (w [Ustawieniach](instrukcja#ustawienia), poz. 4) odległości od wskazanego miejsca. <br/><br/> 1. numer linii <br/> 2. kierunek <br/> 3. za ile jest odjazd (w minutach, gdy znany jest czas rzeczywisty, albo jako gg:mm gdy jest to czas rozkładowy) <br/> 4. przystanek (wraz z odległością, i czasem dojścia) <br/> Każde z pól 1..4 ma przypisane menu kontekstowe (tylko Windows) |
+|||
 | ---- | ---- |
+| [[img/KrakTram.guide-Odjazdy.jpg]] | Aplikacja prezentuje odjazdy z wszystkich przystanków znajdujących się w zadanej (w [Ustawieniach](instrukcja#ustawienia), poz. 4) odległości od wskazanego miejsca. <br/><br/> 1. numer linii <br/> 2. kierunek <br/> 3. za ile jest odjazd (w minutach, gdy znany jest czas rzeczywisty, albo jako gg:mm gdy jest to czas rozkładowy) <br/> 4. przystanek (wraz z odległością, i czasem dojścia) <br/> Każde z pól 1..4 ma przypisane menu kontekstowe (tylko Windows) |
 | [[img/KrakTram.guide-Odjazdy-AppBar.jpg]] | **Menu strony Odjazdy** <br/> 1. sortowanie według nr linii, przystanku, kierunku lub czasu <br/>  2. ponowne wczytanie danych <br/> 3. przejście do strony ustawień ([skok](instrukcja#ustawienia)) |
 | [[img/KrakTram.guide-Odjazdy-MenuLinia.jpg]] | **Menu kontekstowe numeru linii** <br/> 1. sortuj według numeru linii <br/> 2. przejście do strony z listą przystanków linii ([skok](instrukcja#trasa) <br/> Podwójne kliknięcie na numerze linii jest tożsame z wybraniem z menu przejścia do strony listy przystanków (dla Android, to jedyna możliwość tego przejścia). |
 | [[img/KrakTram.guide-Odjazdy-MenuKierunek.jpg]] | **Menu kontekstowe kierunku** <br/> 1. sortuj według kierunku <br/> 2. ukryj dany kierunek <br/> 3. ukryj wszystkie inne kierunki  <br/> Na Android, sortowanie można wybrać z menu strony; pozostała funkcjonalność jest niedostępna. |
